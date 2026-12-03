@@ -359,13 +359,13 @@ export default {
 .kds-ticket {
   /* Font Size Variants */
   &.fontSize-small {
-    --kds-font-scale: 0.85;
-  }
-  &.fontSize-medium {
     --kds-font-scale: 1;
   }
+  &.fontSize-medium {
+    --kds-font-scale: 1.5;
+  }
   &.fontSize-large {
-    --kds-font-scale: 1.25;
+    --kds-font-scale: 2;
   }
 
   background: var(--kds-card);
